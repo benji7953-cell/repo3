@@ -1,0 +1,547 @@
+{
+ "source": "PriceLabs get_listing_prices, listing 507167 (21Cullen), pulled 2026-12-12 read-only",
+ "floor": 439,
+ "base": 498,
+ "rows": [
+  {
+   "date": "2026-12-13",
+   "user_price": 439,
+   "uncustomized_price": 195,
+   "min_stay": 3
+  },
+  {
+   "date": "2026-12-14",
+   "user_price": 439,
+   "uncustomized_price": 197,
+   "min_stay": 3
+  },
+  {
+   "date": "2026-12-15",
+   "user_price": 439,
+   "uncustomized_price": 209,
+   "min_stay": 3
+  },
+  {
+   "date": "2026-12-16",
+   "user_price": 439,
+   "uncustomized_price": 220,
+   "min_stay": 3
+  },
+  {
+   "date": "2026-12-17",
+   "user_price": 439,
+   "uncustomized_price": 226,
+   "min_stay": 3
+  },
+  {
+   "date": "2026-12-18",
+   "user_price": 439,
+   "uncustomized_price": 241,
+   "min_stay": 3
+  },
+  {
+   "date": "2026-12-19",
+   "user_price": 439,
+   "uncustomized_price": 245,
+   "min_stay": 3
+  },
+  {
+   "date": "2026-12-20",
+   "user_price": 439,
+   "uncustomized_price": 249,
+   "min_stay": 4
+  },
+  {
+   "date": "2026-12-21",
+   "user_price": 439,
+   "uncustomized_price": 281,
+   "min_stay": 4
+  },
+  {
+   "date": "2026-12-22",
+   "user_price": -1,
+   "uncustomized_price": 304,
+   "min_stay": 4
+  },
+  {
+   "date": "2026-12-23",
+   "user_price": -1,
+   "uncustomized_price": 356,
+   "min_stay": 4
+  },
+  {
+   "date": "2026-12-24",
+   "user_price": -1,
+   "uncustomized_price": 401,
+   "min_stay": 4
+  },
+  {
+   "date": "2026-12-25",
+   "user_price": -1,
+   "uncustomized_price": 414,
+   "min_stay": 4
+  },
+  {
+   "date": "2026-12-26",
+   "user_price": -1,
+   "uncustomized_price": 426,
+   "min_stay": 4
+  },
+  {
+   "date": "2026-12-27",
+   "user_price": -1,
+   "uncustomized_price": 446,
+   "min_stay": 5
+  },
+  {
+   "date": "2026-12-28",
+   "user_price": -1,
+   "uncustomized_price": 443,
+   "min_stay": 5
+  },
+  {
+   "date": "2026-12-29",
+   "user_price": 450,
+   "uncustomized_price": 450,
+   "min_stay": 5
+  },
+  {
+   "date": "2026-12-30",
+   "user_price": 483,
+   "uncustomized_price": 480,
+   "min_stay": 5
+  },
+  {
+   "date": "2026-12-31",
+   "user_price": 508,
+   "uncustomized_price": 503,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-01",
+   "user_price": 497,
+   "uncustomized_price": 490,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-02",
+   "user_price": 446,
+   "uncustomized_price": 443,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-03",
+   "user_price": 439,
+   "uncustomized_price": 306,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-04",
+   "user_price": 439,
+   "uncustomized_price": 288,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-05",
+   "user_price": 439,
+   "uncustomized_price": 292,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-06",
+   "user_price": 439,
+   "uncustomized_price": 285,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-07",
+   "user_price": 439,
+   "uncustomized_price": 293,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-08",
+   "user_price": 439,
+   "uncustomized_price": 295,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-09",
+   "user_price": 439,
+   "uncustomized_price": 296,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-10",
+   "user_price": 439,
+   "uncustomized_price": 288,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-11",
+   "user_price": 439,
+   "uncustomized_price": 282,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-12",
+   "user_price": 439,
+   "uncustomized_price": 291,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-13",
+   "user_price": 439,
+   "uncustomized_price": 294,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-14",
+   "user_price": 439,
+   "uncustomized_price": 296,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-15",
+   "user_price": 439,
+   "uncustomized_price": 299,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-16",
+   "user_price": 439,
+   "uncustomized_price": 296,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-17",
+   "user_price": 439,
+   "uncustomized_price": 295,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-18",
+   "user_price": 439,
+   "uncustomized_price": 295,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-19",
+   "user_price": 439,
+   "uncustomized_price": 291,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-20",
+   "user_price": 439,
+   "uncustomized_price": 297,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-21",
+   "user_price": 439,
+   "uncustomized_price": 301,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-22",
+   "user_price": 439,
+   "uncustomized_price": 309,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-23",
+   "user_price": 439,
+   "uncustomized_price": 307,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-24",
+   "user_price": 439,
+   "uncustomized_price": 305,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-25",
+   "user_price": 439,
+   "uncustomized_price": 297,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-26",
+   "user_price": 439,
+   "uncustomized_price": 273,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-27",
+   "user_price": 439,
+   "uncustomized_price": 271,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-28",
+   "user_price": 439,
+   "uncustomized_price": 273,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-29",
+   "user_price": 439,
+   "uncustomized_price": 282,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-30",
+   "user_price": 439,
+   "uncustomized_price": 275,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-01-31",
+   "user_price": 439,
+   "uncustomized_price": 280,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-01",
+   "user_price": 439,
+   "uncustomized_price": 262,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-02",
+   "user_price": 439,
+   "uncustomized_price": 257,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-03",
+   "user_price": 439,
+   "uncustomized_price": 258,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-04",
+   "user_price": 439,
+   "uncustomized_price": 268,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-05",
+   "user_price": 439,
+   "uncustomized_price": 277,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-06",
+   "user_price": 439,
+   "uncustomized_price": 283,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-07",
+   "user_price": 439,
+   "uncustomized_price": 278,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-08",
+   "user_price": 439,
+   "uncustomized_price": 276,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-09",
+   "user_price": 439,
+   "uncustomized_price": 273,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-10",
+   "user_price": 439,
+   "uncustomized_price": 271,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-11",
+   "user_price": 439,
+   "uncustomized_price": 345,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-12",
+   "user_price": 439,
+   "uncustomized_price": 371,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-13",
+   "user_price": 439,
+   "uncustomized_price": 359,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-14",
+   "user_price": 439,
+   "uncustomized_price": 351,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-15",
+   "user_price": 439,
+   "uncustomized_price": 340,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-16",
+   "user_price": 439,
+   "uncustomized_price": 336,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-17",
+   "user_price": 439,
+   "uncustomized_price": 349,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-18",
+   "user_price": 439,
+   "uncustomized_price": 355,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-19",
+   "user_price": 439,
+   "uncustomized_price": 378,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-20",
+   "user_price": 439,
+   "uncustomized_price": 384,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-21",
+   "user_price": 439,
+   "uncustomized_price": 359,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-22",
+   "user_price": 439,
+   "uncustomized_price": 354,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-23",
+   "user_price": 439,
+   "uncustomized_price": 358,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-24",
+   "user_price": 439,
+   "uncustomized_price": 370,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-25",
+   "user_price": 439,
+   "uncustomized_price": 359,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-26",
+   "user_price": 439,
+   "uncustomized_price": 385,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-27",
+   "user_price": 439,
+   "uncustomized_price": 368,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-02-28",
+   "user_price": 439,
+   "uncustomized_price": 345,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-03-01",
+   "user_price": 439,
+   "uncustomized_price": 346,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-03-02",
+   "user_price": 439,
+   "uncustomized_price": 372,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-03-03",
+   "user_price": 439,
+   "uncustomized_price": 384,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-03-04",
+   "user_price": 439,
+   "uncustomized_price": 387,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-03-05",
+   "user_price": 439,
+   "uncustomized_price": 405,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-03-06",
+   "user_price": 439,
+   "uncustomized_price": 400,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-03-07",
+   "user_price": 439,
+   "uncustomized_price": 388,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-03-08",
+   "user_price": 439,
+   "uncustomized_price": 380,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-03-09",
+   "user_price": 439,
+   "uncustomized_price": 393,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-03-10",
+   "user_price": 439,
+   "uncustomized_price": 396,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-03-11",
+   "user_price": 439,
+   "uncustomized_price": 413,
+   "min_stay": 5
+  },
+  {
+   "date": "2027-03-12",
+   "user_price": 439,
+   "uncustomized_price": 424,
+   "min_stay": 5
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+opp_id,date_found,rule_id,property,listing_id,category,classification,dates,nights,evidence,estimated_value_low,estimated_value_high,overlaps_with,owner,status
+OPP-001,2026-12-12,ZRI-R001,21Cullen,507167,floor-binding,CONFIRMED-CONDITION,2026-12-13..2027-03-12,78,"Floor $439 beats PriceLabs on 78 of 83 open nights; algorithm avg $312.46; 30-day occ 23% vs market 49%",,,"OPP-003",Benji,open
+OPP-002,2026-12-12,ZRI-R001,Kayak,292161,floor-binding,CONFIRMED-CONDITION,2026-12-13..2027-01-11,,"Floor $445 vs algorithm $160-$316 on open nights; 30-day occ 33% vs market 49%",,,,Benji,open
+OPP-003,2026-12-12,ZRI-R003,21Cullen,507167,orphan-risk,HYPOTHESIS,2026-12-29,1,"If Airbnb inquiry 30 Dec-6 Jan converts, 29 Dec becomes a 1-night gap under a 5-night min-stay",,,"OPP-004",Nikki,open
+OPP-004,2026-12-12,—,21Cullen,507167,unconverted-inquiry,CONFIRMED-CONDITION,2026-12-30..2027-01-06,7,"Airbnb inquiry, gross $3,014.15 (Besty), not confirmed",,,"OPP-003",Reservations,open
+OPP-005,2026-12-12,ZRI-R003,Kayak,292161,orphan-locked,CONFIRMED-CONDITION,2026-12-27,1,"1-night gap between stays; min-stay 3; PriceLabs marks unbookable",,,,Nikki,open
+OPP-006,2026-12-12,ZRI-R006,Portfolio,,ungrouped-listings,CONFIRMED-CONDITION,,,"21 of 74 syncing listings have no PriceLabs group",,,,Nikki,open

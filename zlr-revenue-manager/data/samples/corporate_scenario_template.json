@@ -1,0 +1,33 @@
+{
+ "window_nights": 30,
+ "_note": "TEMPLATE. Replace every value with verified terms from the owner agreement and channel settings; list verified keys in 'verified'.",
+ "options": [
+  {
+   "name": "Corporate direct 30n",
+   "case": "expected",
+   "nightly_rate": 0,
+   "nights": 30,
+   "channel_commission": 0,
+   "payment_processing": 0,
+   "management_fee": 0,
+   "cleaning_fee_charged": 0,
+   "cleaning_cost": 0,
+   "mid_stay_cleans": 0,
+   "model": "managed",
+   "verified": []
+  },
+  {
+   "name": "Short-stay Airbnb",
+   "case": "conservative",
+   "nightly_rate": 0,
+   "nights": 15,
+   "channel_commission": 0,
+   "payment_processing": 0,
+   "management_fee": 0,
+   "cleaning_fee_charged": 0,
+   "cleaning_cost": 0,
+   "model": "managed",
+   "verified": []
+  }
+ ]
+}
