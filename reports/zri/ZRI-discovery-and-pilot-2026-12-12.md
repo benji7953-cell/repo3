@@ -111,6 +111,11 @@ During the build I also checked my own arithmetic with a script and corrected on
 | P4 | Add a monthly (28+ night) price so long-stay demand is captured on Airbnb and direct, not quoted by hand. | Benji / Taha | 19 Dec | Benji | MEDIUM |
 | P5 | Put 21Cullen in a PriceLabs group with orphan-night handling. | Nikki | 19 Dec | Nikki | HIGH |
 
+**Update, 12 Dec: wet-season floor using Benji's method (POL-001)**
+The floor is the comparable furnished rent ($1,400/week), plus electricity at $25–$30 per guest per week and internet at $100/month, divided by 7. That gives **$217.58–$229.01 per night** for 4–6 guests, for both 21Cullen and Kayak, against current floors of $439 and $445.
+- Over the next 90 days at 21Cullen, PriceLabs' own price drops below that floor on only **3–5 of 83 open nights** (its lowest is $195). A floor of about $229 would protect the owner on the weakest nights and leave the rest to PriceLabs.
+- **To decide:** is the floor a published price or the owner's net? If it's net, gross it up for Airbnb commission and the ZLR fee. For example, $229 becomes about $337 at 15% and 20%, but those rates are examples, not verified terms.
+
 **Backtest (wet vs dry, at equal lead times): not done.** The listing only started on 1 May 2026, so there's no wet-season history and STLY returns no data. Use Kayak or a CBD 3-bed with two years of history for the backtest.
 
 ---

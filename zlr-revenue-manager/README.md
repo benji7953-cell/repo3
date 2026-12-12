@@ -4,7 +4,7 @@ Status: **DRAFT v0.1, shadow mode.** Built 12 Dec 2026. Not installed as a Claud
 
 - `SKILL.md` — what Claude follows.
 - `scripts/` — deterministic maths (Python 3.10+, standard library only).
-- `tests/` — `python3 -m pytest -q` (33 tests).
+- `tests/` — `python3 -m pytest -q` (35 tests).
 - `references/` — rules, sources, seasonality, groups, controls, policies (policies await Benji).
 - `templates/` — daily/weekly reports, approval and opportunity registers.
 - `data/samples/` — real PriceLabs extract for 21Cullen (no guest data) used by tests.

@@ -204,3 +204,34 @@ def lead_time_bucket(days: int) -> str:
         if days <= upper:
             return label
     return "365+"
+
+
+# --------------------------------------------------------------------------
+# Wet-season floor: long-term-rent equivalent (Benji's method, 12 Dec 2026)
+# --------------------------------------------------------------------------
+
+def rent_equivalent_floor(weekly_rent, guests: int, electricity_pp_week,
+                          internet_per_month=Decimal("100")) -> Decimal:
+    """Nightly floor = (comparable furnished weekly rent
+                        + electricity per person per week x guests
+                        + internet per month as a weekly amount) / 7.
+
+    weekly_rent: furnished long-term rent for a comparable property (same street
+    or area, same bed/bath, similar size). Internet converts monthly to weekly as
+    x12/52. This is the owner's long-let alternative, before any channel or
+    management fees.
+    """
+    if guests <= 0:
+        raise ValueError("guests must be positive")
+    internet_week = D(internet_per_month) * 12 / 52
+    weekly = D(weekly_rent) + D(electricity_pp_week) * guests + internet_week
+    return money(weekly / 7)
+
+
+def gross_up_for_fees(net_nightly, channel_commission, management_fee) -> Decimal:
+    """Published price needed so the owner still nets `net_nightly`
+    after channel commission and management fee."""
+    keep = (1 - D(channel_commission)) * (1 - D(management_fee))
+    if keep <= 0:
+        raise ValueError("fees consume the whole rate")
+    return money(D(net_nightly) / keep)

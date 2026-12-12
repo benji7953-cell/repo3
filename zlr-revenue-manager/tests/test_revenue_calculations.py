@@ -84,3 +84,18 @@ def test_break_even_round_trips():
                                         (30, "15-30"), (61, "61-90"), (365, "181-365"), (400, "365+")])
 def test_lead_time_buckets(days, label):
     assert lead_time_bucket(days) == label
+
+
+def test_rent_equivalent_floor_kayak_example():
+    from zri_core import rent_equivalent_floor
+    # $1,400/wk + 4 guests x $25 + $100/mo internet = 1523.08/wk -> 217.58/night
+    assert rent_equivalent_floor(1400, 4, 25) == Decimal("217.58")
+    assert rent_equivalent_floor(1400, 6, 30) == Decimal("229.01")
+    with pytest.raises(ValueError):
+        rent_equivalent_floor(1400, 0, 25)
+
+
+def test_gross_up_for_fees():
+    from zri_core import gross_up_for_fees
+    assert gross_up_for_fees(100, Decimal("0.15"), Decimal("0.20")) == Decimal("147.06")
+    assert gross_up_for_fees(100, 0, 0) == Decimal("100.00")
