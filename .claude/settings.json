@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "deny": [
+      "mcp__Claude__update_listing_date_overrides",
+      "mcp__Claude__update_customizations",
+      "mcp__Claude__accept_nudge",
+      "mcp__Claude__refresh_listing_pricing",
+      "mcp__Claude__update_listing_data",
+      "mcp__Claude__update_group_date_overrides",
+      "mcp__Claude__delete_listing_date_overrides",
+      "mcp__Claude__delete_group_date_overrides"
+    ]
+  }
+}

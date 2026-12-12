@@ -13,7 +13,7 @@ import sys
 from decimal import Decimal
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from zri_core import D, StayTerms, money, stay_economics  # noqa: E402
 
 REQUIRED = ["nightly_rate", "nights", "channel_commission", "payment_processing",
